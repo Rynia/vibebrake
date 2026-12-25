@@ -36,7 +36,9 @@ The prompt shows only the evidence. The request for an explanation goes to Claud
 
 In December 2026 OpenAI [halted an experimental internal model](https://www.rttnews.com/3724619/openai-halts-experimental-ai-model-after-agents-begin-pursuing-own-creative-work.aspx?type=corp) after its agents drifted into work nobody had assigned, with internet access they had not been cleared for. The lesson is an old one: the check has to sit outside the thing being checked. An agent in your terminal is a much smaller case, but it can still rewrite the same file back and forth for ten minutes while you are getting coffee. vibebrake is a small check outside the agent: *Catch the loop. Show the evidence. Let you decide.*
 
-Full disclosure: this tool itself was built with AI assistance. That is the point, not a contradiction. The goal is not to stop using AI coding tools—it is to stay awake while using them, keep them as tools rather than drivers, and catch small unattended loops before they turn into real damage.
+There is a quieter, sadder shift happening right now—especially among younger builders and everyone learning alongside these tools. Without noticing, we stop being the ones using the tool and start becoming the tool's approval button: clicking *yes* to code we never read, shipping changes we could not explain, slowly trading away the habit of thinking for speed.
+
+Full disclosure: this tool itself was built with AI assistance. That is the point, not a contradiction. The goal is not to stop using AI—it is to stay awake while using it, keep it as a tool rather than letting it turn us into one, and catch small unattended loops before they become real damage.
 
 ## Quick start
 
