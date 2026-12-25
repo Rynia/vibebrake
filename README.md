@@ -1,5 +1,9 @@
 # vibebrake
 
+[![npm version](https://img.shields.io/npm/v/vibebrake)](https://www.npmjs.com/package/vibebrake)
+[![CI](https://github.com/Rynia/vibebrake/actions/workflows/ci.yml/badge.svg)](https://github.com/Rynia/vibebrake/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](./LICENSE)
+
 **Keep the agent as a tool, not the driver.**
 Claude Code hooks that catch `A → B → A → B` file-state loops and put a checkpoint on unattended edits.
 Deterministic rules, native permission prompts. 0 dependencies, 0 AI, 0 API keys, 0 telemetry.
@@ -107,6 +111,10 @@ The log and session files contain paths, hashes, rule names and timestamps. They
 - **Some failures are invisible.** Claude Code does not run hooks for calls it rejects during input validation, so those cannot count towards `failed-tool-loop`.
 - **Notebooks** count towards the file budget and the failure rule. Their content is not compared.
 - **Every watched edit starts one Node.js process** before and one after the call. Most of that time is Node's own startup.
+
+## Contributing
+
+Bug reports, hook edge cases across Windows/macOS/Linux, and small zero-dependency PRs are welcome. Open an [issue](https://github.com/Rynia/vibebrake/issues) or read [CONTRIBUTING.md](./CONTRIBUTING.md) to get started.
 
 ## Development
 
