@@ -53,6 +53,12 @@ npx vibebrake uninstall   # remove hooks and data
 
 Run `init` in the folder where you start Claude Code.
 
+Or paste directly into Claude Code:
+
+```text
+Run `npx vibebrake init` in this repository, verify the hooks with `npx vibebrake status`, and run `npx vibebrake demo` to show how rewrite loops are caught.
+```
+
 | Option | Command | Effect |
 | --- | --- | --- |
 | *(none)* | `init`, `uninstall` | `.claude/settings.local.json` |
