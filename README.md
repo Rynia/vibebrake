@@ -122,7 +122,7 @@ The log and session files contain paths, hashes, rule names and timestamps. They
 
 ## Contributing
 
-Bug reports, hook edge cases across Windows/macOS/Linux, and small zero-dependency PRs are welcome. Open an [issue](https://github.com/Rynia/vibebrake/issues) or read [CONTRIBUTING.md](./CONTRIBUTING.md) to get started.
+Bug reports, hook edge cases across Windows/macOS/Linux, and small zero-dependency PRs are welcome. Open an [issue](https://github.com/Rynia/vibebrake/issues), read [CONTRIBUTING.md](./CONTRIBUTING.md), or drop by `#vibebrake` on [Discord](https://ryniastudios.com.tr/discord/github).
 
 ## Development
 
@@ -136,4 +136,4 @@ MIT licensed.
 
 ---
 
-*Craft over bloat. — [Rynia Studios](https://ryniastudios.com.tr)*
+*Craft over bloat. — [Rynia Studios](https://ryniastudios.com.tr) · [Discord](https://ryniastudios.com.tr/discord/github)*
